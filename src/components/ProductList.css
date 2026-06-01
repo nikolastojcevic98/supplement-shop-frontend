@@ -1,0 +1,126 @@
+.products-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.products-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.products-header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.products-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.products-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.product-image {
+  flex: 0 0 120px;
+  margin-right: 20px;
+}
+
+.product-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.product-desc {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.product-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #764ba2;
+  margin-bottom: 5px;
+}
+
+.product-stock {
+  color: #28a745;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.add-to-cart {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 0.9rem;
+  transition: opacity 0.3s ease;
+}
+
+.add-to-cart:hover {
+  opacity: 0.9;
+}
+
+.loading {
+  text-align: center;
+  font-size: 2rem;
+  padding: 50px;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .product-image {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

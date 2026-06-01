@@ -1,0 +1,190 @@
+.tracking-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.tracking-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.tracking-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.tracking-empty {
+  text-align: center;
+  color: white;
+  padding: 60px;
+}
+
+.orders-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.order-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+  margin-bottom: 15px;
+}
+
+.order-header h3 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.order-date {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-pending { background: #ffeaa7; color: #d4a000; }
+.status-paid { background: #74b9ff; color: #0984e3; }
+.status-shipped { background: #a29bfe; color: #6c5ce7; }
+.status-delivered { background: #55efc4; color: #00b894; }
+.status-cancelled { background: #fab1a0; color: #d63031; }
+
+.order-items h4 {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #666;
+}
+
+.order-footer {
+  text-align: right;
+  padding-top: 15px;
+  font-size: 1.2rem;
+  color: #764ba2;
+}
+.order-customer {
+  color: #666;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 15px;
+  margin-top: 15px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.order-total {
+  font-size: 1.1rem;
+  color: #764ba2;
+}
+
+.status-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.status-btn {
+  padding: 6px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.status-btn:hover {
+  transform: translateY(-2px);
+}
+
+.status-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.status-paid {
+  background: #74b9ff;
+  color: #0984e3;
+}
+
+.status-paid:hover {
+  background: #0984e3;
+  color: white;
+}
+
+.status-shipped {
+  background: #a29bfe;
+  color: #6c5ce7;
+}
+
+.status-shipped:hover {
+  background: #6c5ce7;
+  color: white;
+}
+
+.status-delivered {
+  background: #55efc4;
+  color: #00b894;
+}
+
+.status-delivered:hover {
+  background: #00b894;
+  color: white;
+}
+
+.status-cancelled {
+  background: #fab1a0;
+  color: #d63031;
+}
+
+.status-cancelled:hover {
+  background: #d63031;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .order-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .status-actions {
+    flex-wrap: wrap;
+  }
+}
